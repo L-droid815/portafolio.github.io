@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Reggae+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+
+
+body {
+    background-color: #1a1a1a;
+    font-family: "Regge One", sans-serif;
+}
+
+/* Fondo gris exacto de la barra según tu diseño de Penpot (#b1b2b5) */
+.menu-container {
+    background-color: #b1b2b5;
+    padding: 12px 30px;
+}
+
+/* Configuración de distribución entre extremos */
+.menu-container nav {
+    display: flex;
+    justify-content: space-between; /* Coloca 'AF' a la izquierda y la lista a la derecha */
+    align-items: center;            /* Centra ambos lados verticalmente */
+}
+
+/* Estilo para 'AF' reemplazando al icono */
+.logo {
+    max-width: 100px;
+}
+
+/* Estilo para la lista de menú */
+.menu-container ul {
+    display: flex;
+    gap: 20px; /* Espaciado entre los enlaces del menú */
+}
+
+.menu-container ul li a {
+    color: #000000;
+    font-weight: 600;
+}
