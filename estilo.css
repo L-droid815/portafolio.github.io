@@ -43,3 +43,58 @@ body {
     color: #000000;
     font-weight: 600;
 }
+
+/*Esta es la parte del main*/
+
+/* Corrección de tipografía: era "Reggae One" */
+body {
+    background-color: #1a1a1a;
+    font-family: "Reggae One", sans-serif;
+    color: #ffffff; /* Para que el texto sea visible sobre el fondo oscuro */
+}
+
+/* --- SECCIÓN SOBRE MÍ --- */
+
+/* Sección contenedora principal */
+.sobre-mi {
+    display: flex;
+    align-items: center;      /* Alinea verticalmente al centro la imagen y el texto */
+    justify-content: center;  /* Centra el conjunto en la pantalla */
+    gap: 40px;                /* Espacio entre la foto y la columna de texto */
+    max-width: 900px;         /* Ancho máximo recomendado para todo el bloque */
+    margin: 50px auto;        /* Margen superior/inferior y centrado horizontal */
+    padding: 0 20px;
+    text-align: center;
+}
+
+/* Contenedor exacto para la foto */
+.contenedor-foto {
+    width: 298px;
+    height: 333px;
+    flex-shrink: 0;           /* Evita que la foto se encoja si la pantalla cambia de tamaño */
+}
+
+/* Ajuste de la imagen dentro del contenedor */
+.contenedor-hijo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;        /* Mantiene la proporción de la imagen cubriendo el área sin deformarse */
+    border-radius: 8px;       /* Opcional: bordes ligeramente redondeados */
+}
+
+/* Contenedor del texto */
+.contenedor-texto {
+    color: #ffffff;           /* Texto en blanco para contraste sobre fondo oscuro */
+    max-width: 500px;         /* Permite que el texto fluya de forma fluida */
+}
+
+.contenedor-texto h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.contenedor-texto p {
+    line-height: 1.6;         /* Mejora la legibilidad del texto */
+    font-size: 1rem;
+}
