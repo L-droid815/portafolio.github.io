@@ -98,3 +98,27 @@ body {
     line-height: 1.6;         /* Mejora la legibilidad del texto */
     font-size: 1rem;
 }
+
+/*Esta es la parte de los proyectos*/
+
+.proyectos{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-left: 60rem;
+    margin: 10px 20px;
+}
+
+.proyecto-1, .proyecto-2, .proyecto-3{
+    height: 300px;
+    width: 300px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    gap: 10px;
+}
+
+.parrafo-proyecto-1, .parrafo-proyecto-2, .parrafo-proyecto-3{
+    color: black;
+    text-align: center;
+    
+}
