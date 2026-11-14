@@ -46,13 +46,6 @@ body {
 
 /*Esta es la parte del main*/
 
-/* Corrección de tipografía: era "Reggae One" */
-body {
-    background-color: #1a1a1a;
-    font-family: "Reggae One", sans-serif;
-    color: #ffffff; /* Para que el texto sea visible sobre el fondo oscuro */
-}
-
 /* --- SECCIÓN SOBRE MÍ --- */
 
 /* Sección contenedora principal */
@@ -101,24 +94,63 @@ body {
 
 /*Esta es la parte de los proyectos*/
 
-.proyectos{
+/* --- SECCIÓN PROYECTOS --- */
+
+.seccion-proyectos {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.titulo-proyectos {
+    text-align: center;
+    font-size: 2.2rem;
+    font-style: italic;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+.contenedor-proyectos {
     display: flex;
     flex-direction: column;
-    gap: 40px;
-    margin-left: 60rem;
-    margin: 10px 20px;
+    gap: 40px; /* Espacio vertical entre proyectos */
 }
 
-.proyecto-1, .proyecto-2, .proyecto-3{
-    height: 300px;
+/* Fila individual que contiene el vídeo a la izquierda y el texto a la derecha */
+.tarjeta-proyecto {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Caja contenedora del video */
+.contenedor-video {
     width: 300px;
+    height: 300px;
     background-color: #ffffff;
     border-radius: 10px;
-    gap: 10px;
+    overflow: hidden; /* Mantiene el video dentro de las esquinas redondeadas */
+    flex-shrink: 0;
 }
 
-.parrafo-proyecto-1, .parrafo-proyecto-2, .parrafo-proyecto-3{
-    color: black;
-    text-align: center;
-    
+.contenedor-video video {
+    height: 10;
+    width: 100px;
+    object-fit: cover; /* Ajusta el video para llenar el recuadro */
+}
+
+/* Texto del proyecto */
+.info-proyecto {
+    color: #ffffff;
+}
+
+.info-proyecto h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.info-proyecto p {
+    font-size: 1rem;
+    color: #d1d1d1;
+    line-height: 1.5;
 }
