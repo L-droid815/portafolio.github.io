@@ -1,5 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Reggae+One&display=swap');
 
+@import url('https://fonts.googleapis.com/css2?family=Sonsie+One&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -67,6 +69,10 @@ body {
     text-align: center;
 }
 
+#texto-presentacion-1{
+    font-family: "Sonsie One", sans-serif;
+}
+
 /* Contenedor exacto para la foto */
 .contenedor-foto {
     width: 298px;
@@ -103,18 +109,22 @@ body {
 
 /* --- SECCIÓN PROYECTOS --- */
 
-.seccion-proyectos {
-    max-width: 900px;
-    margin: 40px auto;
-    padding: 0 20px;
+.tarjeta-proyecto {
+    display: flex;
+    flex-direction: column; /* Pone el video arriba y el texto abajo */
+    align-items: center;    /* Centra tanto el video como el texto perfectamente */
+    text-align: center;     /* Centra el contenido del texto */
+    gap: 15px;              /* Espacio entre el video y la descripción */
+    width: 100%;
 }
 
 .titulo-proyectos {
     text-align: center;
     font-size: 2.2rem;
-    font-style: italic;
+    font-family: "Sonsie One", sans-serif;
     margin-bottom: 30px;
     color: #ffffff;
+    margin-top: 10px;
 }
 
 .contenedor-proyectos {
@@ -126,14 +136,15 @@ body {
 /* Fila individual que contiene el vídeo a la izquierda y el texto a la derecha */
 .tarjeta-proyecto {
     display: flex;
+    justify-content: center;
     align-items: center;
     gap: 30px;
 }
 
 /* Caja contenedora del video */
 .contenedor-video {
-    width: 300px;
-    height: 300px;
+    height: 360px;
+    width: 660px;
     background-color: #ffffff;
     border-radius: 10px;
     overflow: hidden; /* Mantiene el video dentro de las esquinas redondeadas */
@@ -141,8 +152,8 @@ body {
 }
 
 .contenedor-video video {
-    width: 100%;
-    height: 100%;
+    height: 360px;
+    width: 660px;
     object-fit: cover; /* Ajusta el video para llenar el recuadro */
 }
 
@@ -160,4 +171,60 @@ body {
     font-size: 1rem;
     color: #d1d1d1;
     line-height: 1.5;
+}
+
+/*Esta es la parte del footer*/
+
+/* --- SECCIÓN FOOTER --- */
+
+.footer-container {
+    max-width: 900px;
+    margin: 60px auto 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+#encabezado-footer {
+    font-size: 2.2rem;
+    font-family: "Sonsie One", sans-serif;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+/* Contenedor principal de los elementos de contacto */
+.imagenes-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px; /* Espacio horizontal entre cada bloque de contacto */
+    flex-wrap: wrap; /* Permite que baje de línea si la pantalla es muy pequeña */
+}
+
+/* Cada bloque individual (icono + texto) */
+.item-contacto {
+    display: flex;
+    flex-direction: column; /* Pone el icono arriba y el texto abajo */
+    align-items: center;
+    gap: 10px; /* Espacio entre el icono y su texto */
+}
+
+/* Tamaño controlado para los iconos del footer */
+.item-contacto img {
+    width: 110px;
+    height: 116px;
+    object-fit: contain;
+}
+
+/* Estilo del texto de contacto */
+.item-contacto p {
+    font-size: 0.95rem;
+    color: #d1d1d1;
+}
+
+button{
+    cursor: pointer;
+    background-color: #c5c5c5;
+    color: #1a1a1a;
+    padding: 5px 5px 5px 5px;
+    border-radius: 5px;
 }
